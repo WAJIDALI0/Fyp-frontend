@@ -1,0 +1,25 @@
+.sidebar {
+    height: 100vh;
+    background-color: #2d2f36;
+    padding: 1rem;
+  }
+  
+  .sidebar h4 {
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .nav-link {
+    color: #ccc !important;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .nav-link:hover,
+  .nav-link.active {
+    background-color: #444;
+    color: #fff !important;
+  }
+  
